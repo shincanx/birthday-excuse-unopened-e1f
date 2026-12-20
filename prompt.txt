@@ -1,0 +1,14 @@
+Kamu BUILDER make.fun entry 1 REBUILD (direktori lama e1a-e1e kena flag, JANGAN baca/sentuh), TIDAK submit. Slug: u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b (maks 200 char, GitHub-backed).
+Teks final PERSIS satu baris (136 char): Your birthday is saved in my phone under 'DO NOT FORGET' — I respected the instruction so much I never opened it, like a surprise party.
+Judul: Do Not Forget, Unopened
+Direktori BARU: ~/workspace/makefun/birthday-excuse-unopened-e1f ; kit DI LUAR repo: ~/workspace/makefun/birthday-excuse-unopened-e1f-kit ; repo publik: shincanx/birthday-excuse-unopened-e1f (suffix naik kalau sudah ada, laporkan).
+ALUR:
+1. Download kit FRESH https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/kit ke kit dir, unpack, baca RULES.txt.
+2. INIT DULU di direktori entry kosong persis RULES; jangan baca .makefun/* sesudah init; freshness.json ter-commit HEAD final.
+3. main.py stdlib saja, open INLINE eksplisit tanpa helper: with open(os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt'),'w',encoding='utf-8') as f: tulis teks persis. Run MAKEFUN_OUTPUT_DIR tmp, verifikasi persis+136.
+4. EDIT revisi beneran (komentar/struktur, teks+path tetap), run lagi verifikasi.
+5. README.md 3 badge markdown LINKED pola: [![make.fun · u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b) ; [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/shincanx/<repo>/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b) ; [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/shincanx/<repo>/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b) Tanpa shields.io.
+6. prompt.txt instruksi builder verbatim via file write.
+7. Commit semua; repo publik+push+About via python3 ~/workspace/makefun/gh-flow.py (homepage https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun), verify remote HEAD.
+Jangan pkill/setsid/nohup, jangan cetak secret. Flag execution-risk = BERHENTI laporkan persis.
+Laporan: workdir, kitdir unpacked berisi cli/, repo, commit SHA penuh, judul, teks+char, verifikasi, About/push.
